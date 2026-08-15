@@ -10,10 +10,10 @@ I'm one of those people with old-gen CPUs from the last millenium (in my case, f
 
 It's still good enough for me to do some cool things though, which you can find in my repositories, and the currently most important for me are super-pinned just below. I love to do something useful that enables me to be creative (else it's boring) and learn new things along the way.
 
-- 🔭 I’m currently working on:
+<!--- 🔭 I’m currently working on:
   - a forever being developed voice assistant, V.I.S.O.R.
   - my 30 V / 3 A linear power supply
-- 🌱 I’m currently learning: Electrical and Computer Engineering at university, and programming and messing with electronics (check the repos here for both things) in my free time (trying to fix and/or improve devices I have, and also make things, like a PSU)
+- 🌱 I’m currently learning: Electrical and Computer Engineering at university, and programming and messing with electronics (check the repos here for both things) in my free time (trying to fix and/or improve devices I have, and also make things, like a PSU)-->
 - ✨ Some ideas I like: IoT, low-level programming and Reverse Engineering, and electronics
 - 💬 Ask me about: anything you'd like - in my social media, an Issue [here](https://github.com/DADi590/DADi590/issues), or a Discussion [here](https://github.com/DADi590/DADi590/discussions).
 - 😄 Pronouns: He/Him
@@ -30,26 +30,19 @@ It's still good enough for me to do some cool things though, which you can find 
 | [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com)    | [edw590](https://www.linkedin.com/in/edw590)
 | [![Twitter](https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white)](https://twitter.com)        | [Edw590](https://twitter.com/Edw590)
 
-### Some GitHub statistics
-
-![My GitHub stats](https://github-readme-stats.vercel.app/api?username=Edw590&show_icons=true&include_all_commits=true&theme=darcula)
-![My GitHub most used languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Edw590&langs_count=10&layout=compact&theme=darcula)
-
 ### Super-pinned repositories
 
 #### Electronics + Programming
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=Edw590&repo=iob-soc-pong)](https://github.com/Edw590/iob-soc-pong)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=IObundle&repo=iob-soc)](https://github.com/IObundle/iob-soc)
+- [Pong in FPGA on RISC-V CPU](https://github.com/Edw590/iob-soc-pong)
+- [IOb-SoC (not mine, but helped)](https://github.com/IObundle/iob-soc)
 
 #### Electronics
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=DADi590&repo=Homemade-DC-PSU)](https://github.com/DADi590/Homemade-DC-PSU)
+- [Homemade 30V/3A DC PSU](https://github.com/DADi590/Homemade-DC-PSU)
 
 #### Programming
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=DADi590&repo=F1DP)](https://github.com/DADi590/F1DP)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=DADi590&repo=TestOS)](https://github.com/DADi590/TestOS)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=DADi590&repo=V.I.S.O.R.---A-real-assistant--Android-Client)](https://github.com/DADi590/V.I.S.O.R.---A-real-assistant--Android-Client)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=Edw590&repo=VISOR---Server-Version-Assistant)](https://github.com/Edw590/VISOR---Server-Version-Assistant)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=Edw590&repo=3DMazeMod)](https://github.com/Edw590/3DMazeMod)
-[![](https://github-readme-stats.vercel.app/api/pin/?theme=darcula&username=DADi590&repo=Chrome-Dino-Game-in-Assembly)](https://github.com/DADi590/Chrome-Dino-Game-in-Assembly)
-
-Amazing credits for the images above: https://github.com/anuraghazra/github-readme-stats.
+- [F1DP (Fallout 1 DOS Patcher)](https://github.com/DADi590/F1DP)
+- [Windows 3D Maze multi-monitor mod](https://github.com/Edw590/3DMazeMod)
+- [TestOS-WyoOS](https://github.com/DADi590/TestOS)
+- [V.I.S.O.R. - Android Version Assistant](https://github.com/DADi590/V.I.S.O.R.---A-real-assistant--Android-Client)
+- [V.I.S.O.R. - A Voice Assistant](https://github.com/Edw590/VISOR---Server-Version-Assistant)
+- [Chrome Dino Game in Assembly](https://github.com/DADi590/Chrome-Dino-Game-in-Assembly)
