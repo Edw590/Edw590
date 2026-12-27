@@ -1,4 +1,4 @@
-**Deprecation warning:** I might go very slow or just stop with things here. There's an instantaneous way of doing everything now... Not too wow to accomplish hard stuff if anyone can just ask and it'll be done in 5 minutes. Pointless.
+**Deprecation warning:** I'm going very slow (I've just been stopped really) with things here. There's an instantaneous way of doing everything now... Not too wow/magical to accomplish hard stuff/solve a complex problem if anyone can just ask and it'll be done in 5 minutes for them. Pointless.
 
 But I'll keep the rest of the README here below, because why not, I guess.
 
