@@ -1,3 +1,5 @@
+Deprecation warning: I might go very slow or stop with things here. There's an instantaneous way of doing everything now... Not too wow to do accomplish hard stuff if anyone can just ask and it'll be done in 5 minutes.
+
 ### Greetings fellow voyager! 👋
 
 Welcome to my personal projects space! (Includes electronics and programming projects, not just programming ones)
